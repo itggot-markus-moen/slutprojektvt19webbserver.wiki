@@ -1,3 +1,18 @@
+# 04/04-19
+
+## Vad har jag gjort idag?
+
+Jag har gjort klart inloggning och registrering och har börjat fixa med att man ska kunna se sina karaktärer. 
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag hade en del problem med att fixa inloggningen på ett bra sätt. 
+
+## Vad ska jag göra nästa gång?
+
+Jag ska fixa med så att man kan se karaktärer och om jag hinner så ska jag börja med slumpfunktionen. 
+
+
 # 28/03-19
 
 ## Vad har jag gjort idag?
