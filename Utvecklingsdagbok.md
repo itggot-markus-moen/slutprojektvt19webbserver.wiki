@@ -1,3 +1,18 @@
+# 11/04-19
+
+## Vad har jag gjort idag?
+
+Jag har fixat så att man kan lista alla karaktärer och se detaljer för varje enskild karaktär. 
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har blivit påmind om att slim är mycket känslig för indentering och jag har även haft problem med att min server inte uppdateras automatiskt med rerun. 
+
+## Vad ska jag göra nästa gång?
+
+Jag ska göra klart slumpfunktionen. 
+
+
 # 04/04-19
 
 ## Vad har jag gjort idag?
