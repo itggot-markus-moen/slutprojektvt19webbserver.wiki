@@ -1,3 +1,18 @@
+# 24/04-19
+
+## Vad har jag gjort idag?
+
+Jag har fixat så att man kan slumpa karaktärer. 
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har ofta problem med att jag tänker att variabler är något annat än jag tror de är (t.ex. x är ["y"] istället för "y"). Jag får alltså ofta "No such bind parameter".
+
+## Vad ska jag göra nästa gång?
+
+Det jag har kvar att göra är att lägga till säkerhet och göra så att input kontrolleras, göra så att man kan dela äganderätt med andra användare och möjligtvis lägga till ability scores till karaktärer. Delning har nog högst prioritet, ability scores lägst. 
+
+
 # 11/04-19
 
 ## Vad har jag gjort idag?
