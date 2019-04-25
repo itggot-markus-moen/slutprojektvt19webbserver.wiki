@@ -1,3 +1,18 @@
+# 25/04-19
+
+## Vad har jag gjort idag?
+
+Jag har lagt till delning av karaktärer och gjort så att man måste vara inloggad för att få tillgång till sidan. Jag har även börjat fixa med att input kontrolleras, t.ex. så måste användarnamn vara unika. 
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har problem med att en route inte redirectar dit jag vill. 
+
+## Vad ska jag göra nästa gång?
+
+Jag ska fortsätta fixa med kontrollering av input och jag ska nog lägga till ability scores. 
+
+
 # 24/04-19
 
 ## Vad har jag gjort idag?
