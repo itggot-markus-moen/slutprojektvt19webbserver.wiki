@@ -1,3 +1,18 @@
+# 29/04-19
+
+## Vad har jag gjort idag?
+
+Jag har lagt till mer kontrollering av input och jag har lagt till så att man kan ta bort karaktärer. Jag har även gjort så att man måste äga karaktären som man tar bort. 
+
+## Vad har jag lärt mig/vad var svårt?
+
+jag saknade ett = som gav mig mycket problem. Jag har lärt mig hur man använder byebug. 
+
+## Vad ska jag göra nästa gång?
+
+Jag ska nog lägga till ability scores. 
+
+
 # 25/04-19
 
 ## Vad har jag gjort idag?
