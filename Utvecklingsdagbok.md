@@ -1,3 +1,18 @@
+# 02/05-19
+
+## Vad har jag gjort idag?
+
+Jag har lagt till ability scores (strength, dexterity o.s.v.) till karaktärer. Jag har även lagt in en funktion som låter en slumpa om en karaktär. 
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag lade till några kolumner till karaktärstabellen och tänkte inte på att mycket använder sig av den. Det blev mycket att fixa så att allt lästes in rätt. 
+
+## Vad ska jag göra nästa gång?
+
+Jag ska rita diagram och göra klart projektplanen. Jag måste också komma ihåg att städa lite bland min kod (främst ta bort onödiga kommentarer). 
+
+
 # 29/04-19
 
 ## Vad har jag gjort idag?
@@ -6,7 +21,7 @@ Jag har lagt till mer kontrollering av input och jag har lagt till så att man k
 
 ## Vad har jag lärt mig/vad var svårt?
 
-jag saknade ett = som gav mig mycket problem. Jag har lärt mig hur man använder byebug. 
+Jag saknade ett = som gav mig mycket problem. Jag har lärt mig hur man använder byebug. 
 
 ## Vad ska jag göra nästa gång?
 
