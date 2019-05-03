@@ -1,3 +1,18 @@
+# 03/05-19
+
+## Vad har jag gjort idag?
+
+Jag har lagt till diagram och gjort så att man inte kan dela med sig själv.  
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag tror att jag  har en annan standard på ER-diagram än den vi fick lära oss (när det gäller vilken sorts relation det är) men det borde vara förståeligt. 
+
+## Vad ska jag göra nästa gång?
+
+Njuta av att vara klar. 
+
+
 # 02/05-19
 
 ## Vad har jag gjort idag?
