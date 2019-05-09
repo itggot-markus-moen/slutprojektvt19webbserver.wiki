@@ -1,3 +1,18 @@
+# 09/05-19
+
+## Vad har jag gjort idag?
+
+Jag har lagt in yard-dokumentering. 
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har typ lärt mig hur yard ska vara. 
+
+## Vad ska jag göra nästa gång?
+
+Gå igenom feedback och se vad jag ska göra utifrån den. 
+
+
 # 03/05-19
 
 ## Vad har jag gjort idag?
