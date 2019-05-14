@@ -1,3 +1,18 @@
+# 14/05-19
+
+## Vad har jag gjort idag?
+
+Jag har tagit bort några "require" från model som inte skulle vara där. 
+
+## Vad har jag lärt mig/vad var svårt?
+
+Inget direkt, tog bara bort lite saker som inte skulle vara där de var. 
+
+## Vad ska jag göra nästa gång?
+
+Se om det är något mer jag ska göra för kompletteringen. 
+
+
 # 09/05-19
 
 ## Vad har jag gjort idag?
