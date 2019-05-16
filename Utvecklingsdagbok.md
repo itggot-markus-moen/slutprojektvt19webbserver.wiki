@@ -1,3 +1,18 @@
+# 16/05-19
+
+## Vad har jag gjort idag?
+
+Jag har flyttat bcrypten för kontroll av lösenord vid inloggning till model från controller. 
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag blandade ihop var man satte vilket lösenord vid bcrypt kontrollen men det var lätt fixat. 
+
+## Vad ska jag göra nästa gång?
+
+Njuta av att jag nu faktiskt är klar. Saker som skulle kunna förbättras med applikationen är dock att göra så att delade karaktärer inte kommer upp två gånger. Man skulle även kunna sortera ability scores beroende på klass. Fler funktioner skulle såklart kunna läggas till om man vill göra applikationen mer användbar. 
+
+
 # 14/05-19
 
 ## Vad har jag gjort idag?
